@@ -1,26 +1,38 @@
-# Hey there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px" height="28px">
-```python
-class AboutMe:
-    name = "Ovidio Calvet"
-    university = "University of Florida"
-    hobbies = [
-                  "Surfing",
-                  "Running",
-                  "Playing Guitar",
-                  "Brain Health & Nutrition",
-                  "Self Improvement"
-              ]
-      
-  def getEthnicity():
-      return "Cuban-Guatemalan"
-    
-  def getHometown():
-      return "Boca Raton, Fl"
+<div align="center">
+    <br>
+    <br>
+    Hi, I'm <b>Ovidio</b>, Computer Science @ UF 🐊
+    <p>
+        <a href="mailto:calvetovidio@gmail.com">E-Mail</a> • 
+        <a href="https://linkedin.com/in/ovidio-calvet">Linkedin</a>
+    </p>
+    <br>
+    <br>
+    I love everything linux, the terminal, and system design
+    <br>
+    <br>
+</div>
 
-  def getAmbitions():
-      return [
-                  "Never stop learning",
-                  "Earn an Internship",
-                  "Design and build my own home"
-             ]
-```
+### Current
+
+- Software Delivery and Cloud Intern @ Dark Wolf 🐺
+- Building a rust cli client with a native edge computing llm proxy 🦀
+- Stack: rust, python, postgres, sqlite, redis, litellm, docker, kubernetes 💻
+
+### About Me
+
+1. I love surfing and music
+2. I run, lift, and read in my freetime
+3. Favorite quote: "You don't rise to the level of your goals, you fall to the level of your systems" - James Clear
+
+### Fall '26
+
+- Operating Systems
+- Programming Language Concepts
+- Introduction to Software Engineering
+- Engineering Statistics
+
+<br>
+<br>
+
+**I use arch btw**
