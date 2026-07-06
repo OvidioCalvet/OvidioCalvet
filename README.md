@@ -21,9 +21,10 @@
 
 ### About Me
 
-1. I love to cook, play the guitar, & read
-2. I run, lift, surf, & rock climb for fun
-3. Favorite quote: *"You don't rise to the level of your goals, you fall to the level of your systems"* - James Clear
+1. I love to cook food for people, play the guitar, & read books
+2. I run far, lift heavy weights, surf waves, & climb rocks for fun
+
+*"You don't rise to the level of your goals, you fall to the level of your systems"* - James Clear
 
 ### Fall '26
 
