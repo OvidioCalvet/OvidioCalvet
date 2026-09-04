@@ -13,12 +13,6 @@
     <br>
 </div>
 
-### Current
-
-- Software Delivery and Cloud Intern @ Dark Wolf 🐺
-- Building a rust cli client with a native edge computing llm proxy 🦀
-- Stack: rust, python, postgres, sqlite, redis, litellm, docker, kubernetes 💻
-
 ### About Me
 
 1. I love to cook food for people, play the guitar, & read books
@@ -26,12 +20,22 @@
 
 *"You don't rise to the level of your goals, you fall to the level of your systems"* - James Clear
 
-### Fall '26
-
+### Current - Fall '26
+**Classes @ UF**
 - Operating Systems
 - Programming Language Concepts
 - Introduction to Software Engineering
 - Engineering Statistics
+
+**Personal Projects**
+- HTTP from scratch in GO
+- Kubernetes the hard way
+
+### Experience
+
+- Prev Software Delivery and Cloud Intern @ Dark Wolf 🐺
+- Built a rust cli client with a native edge computing llm proxy 🦀
+- Stack: rust, python, postgres, sqlite, redis, litellm, docker, kubernetes 💻
 
 <br>
 <br>
