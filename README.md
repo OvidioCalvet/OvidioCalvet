@@ -1,14 +1,14 @@
 <div align="center">
     <br>
     <br>
-    Hi, I'm <b>Ovidio</b>, Computer Science @ UF 🐊
+    Hi, I'm <b>Ovidio</b>, Computer Science + EE Minor @ UF 🐊
     <p>
         <a href="mailto:calvetovidio@gmail.com">E-Mail</a> • 
         <a href="https://linkedin.com/in/ovidio-calvet">Linkedin</a>
     </p>
     <br>
     <br>
-    I love everything linux, the terminal, and system design
+    I love everything linux, the terminal, and distributed systems
     <br>
     <br>
 </div>
@@ -20,16 +20,17 @@
 
 *"You don't rise to the level of your goals, you fall to the level of your systems"* - James Clear
 
-### Current - Fall '26
+### Upcoming - Spring '27
 **Classes @ UF**
-- Operating Systems
-- Programming Language Concepts
-- Introduction to Software Engineering
-- Engineering Statistics
+- Digital Logic
+- Databases
+- Elements of Electrical Engineering
+- AI Fundamentals
 
 **Personal Projects**
+- OS Kernel from scratch in C
 - HTTP from scratch in GO
-- Kubernetes the hard way
+- Personal Arch Environment & Configuration
 
 ### Experience
 
